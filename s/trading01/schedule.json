@@ -1,0 +1,587 @@
+[
+ {
+  "day": 1,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 1,
+  "title": "الخطة قبل الصفقة",
+  "fixed": false,
+  "file": "s/trading01/001.jpg"
+ },
+ {
+  "day": 1,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 17,
+  "title": "حدد وقت للتعلّم",
+  "fixed": false,
+  "file": "s/trading01/002.jpg"
+ },
+ {
+  "day": 2,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 2,
+  "title": "الشاشة المطفأة قرار",
+  "fixed": false,
+  "file": "s/trading01/003.jpg"
+ },
+ {
+  "day": 2,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 18,
+  "title": "الخسارة واردة",
+  "fixed": false,
+  "file": "s/trading01/004.jpg"
+ },
+ {
+  "day": 3,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 3,
+  "title": "الصبر جزء من الخطة",
+  "fixed": false,
+  "file": "s/trading01/005.jpg"
+ },
+ {
+  "day": 3,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 19,
+  "title": "وش هي المقاومة؟",
+  "fixed": false,
+  "file": "s/trading01/006.jpg"
+ },
+ {
+  "day": 4,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 4,
+  "title": "رأس مالك أولًا",
+  "fixed": false,
+  "file": "s/trading01/007.jpg"
+ },
+ {
+  "day": 4,
+  "slot": "ليل",
+  "set": "t1",
+  "num": 1,
+  "title": "ابدأ بالأساس",
+  "fixed": false,
+  "file": "s/trading01/008.jpg"
+ },
+ {
+  "day": 5,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 5,
+  "title": "تعلّم قبل ما تتداول",
+  "fixed": false,
+  "file": "s/trading01/009.jpg"
+ },
+ {
+  "day": 5,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 20,
+  "title": "جرّب حساب تجريبي",
+  "fixed": false,
+  "file": "s/trading01/010.jpg"
+ },
+ {
+  "day": 6,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 6,
+  "title": "البساطة تكسب",
+  "fixed": false,
+  "file": "s/trading01/011.jpg"
+ },
+ {
+  "day": 6,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 21,
+  "title": "خفف التشتيت",
+  "fixed": false,
+  "file": "s/trading01/012.jpg"
+ },
+ {
+  "day": 7,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 7,
+  "title": "السوق ما يطير",
+  "fixed": false,
+  "file": "s/trading01/013.jpg"
+ },
+ {
+  "day": 7,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 22,
+  "title": "وش يعني تذبذب؟",
+  "fixed": false,
+  "file": "s/trading01/014.jpg"
+ },
+ {
+  "day": 8,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 8,
+  "title": "سجّل كل صفقة",
+  "fixed": false,
+  "file": "s/trading01/015.jpg"
+ },
+ {
+  "day": 8,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 23,
+  "title": "وش أصعب شي عليك؟",
+  "fixed": false,
+  "file": "s/trading01/016.jpg"
+ },
+ {
+  "day": 9,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 9,
+  "title": "الصورة الكبيرة أولًا",
+  "fixed": false,
+  "file": "s/trading01/017.jpg"
+ },
+ {
+  "day": 9,
+  "slot": "ليل",
+  "set": "t1",
+  "num": 2,
+  "title": "لا تخاطر بما لا تتحمّل خسارته",
+  "fixed": false,
+  "file": "s/trading01/018.jpg"
+ },
+ {
+  "day": 10,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 10,
+  "title": "الخسارة جزء من الطريق",
+  "fixed": false,
+  "file": "s/trading01/019.jpg"
+ },
+ {
+  "day": 10,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 24,
+  "title": "راجع تجربتك",
+  "fixed": false,
+  "file": "s/trading01/020.jpg"
+ },
+ {
+  "day": 11,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 11,
+  "title": "الاستمرارية تغلب الحماس",
+  "fixed": false,
+  "file": "s/trading01/021.jpg"
+ },
+ {
+  "day": 11,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 25,
+  "title": "وش هو وقف الخسارة؟",
+  "fixed": false,
+  "file": "s/trading01/022.jpg"
+ },
+ {
+  "day": 12,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 12,
+  "title": "لا تطارد السعر",
+  "fixed": false,
+  "file": "s/trading01/023.jpg"
+ },
+ {
+  "day": 12,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 26,
+  "title": "بعد 3 أرباح، انتبه",
+  "fixed": false,
+  "file": "s/trading01/024.jpg"
+ },
+ {
+  "day": 13,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 13,
+  "title": "المهارة تنبني بالوقت",
+  "fixed": false,
+  "file": "s/trading01/025.jpg"
+ },
+ {
+  "day": 13,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 27,
+  "title": "ودّك تتعلم من الصفر؟",
+  "fixed": true,
+  "file": "s/trading01/026.jpg"
+ },
+ {
+  "day": 14,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 14,
+  "title": "صفِّ ذهنك قبل السوق",
+  "fixed": false,
+  "file": "s/trading01/027.jpg"
+ },
+ {
+  "day": 14,
+  "slot": "ليل",
+  "set": "t1",
+  "num": 3,
+  "title": "٣ أخطاء يقع فيها المبتدئ",
+  "fixed": false,
+  "file": "s/trading01/028.jpg"
+ },
+ {
+  "day": 15,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 15,
+  "title": "السوق مرآة لك",
+  "fixed": false,
+  "file": "s/trading01/029.jpg"
+ },
+ {
+  "day": 15,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 28,
+  "title": "وش يعني سيولة؟",
+  "fixed": false,
+  "file": "s/trading01/030.jpg"
+ },
+ {
+  "day": 16,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 16,
+  "title": "اعرف أوقات السوق",
+  "fixed": false,
+  "file": "s/trading01/031.jpg"
+ },
+ {
+  "day": 16,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 30,
+  "title": "ابدأ بخطة بسيطة",
+  "fixed": false,
+  "file": "s/trading01/032.jpg"
+ },
+ {
+  "day": 17,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 17,
+  "title": "الأخبار تحرّك السوق",
+  "fixed": false,
+  "file": "s/trading01/033.jpg"
+ },
+ {
+  "day": 17,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 1,
+  "title": "وش يعني تداول؟",
+  "fixed": false,
+  "file": "s/trading01/034.jpg"
+ },
+ {
+  "day": 18,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 18,
+  "title": "قلّل المخاطرة",
+  "fixed": false,
+  "file": "s/trading01/035.jpg"
+ },
+ {
+  "day": 18,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 2,
+  "title": "لا تستعجل",
+  "fixed": false,
+  "file": "s/trading01/036.jpg"
+ },
+ {
+  "day": 19,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 19,
+  "title": "الوقف قبل الدخول",
+  "fixed": false,
+  "file": "s/trading01/037.jpg"
+ },
+ {
+  "day": 19,
+  "slot": "ليل",
+  "set": "t1",
+  "num": 5,
+  "title": "جرّب أولًا على حساب تجريبي",
+  "fixed": false,
+  "file": "s/trading01/038.jpg"
+ },
+ {
+  "day": 20,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 20,
+  "title": "العائد مقابل المخاطرة",
+  "fixed": false,
+  "file": "s/trading01/039.jpg"
+ },
+ {
+  "day": 20,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 3,
+  "title": "ابدأ من هنا",
+  "fixed": false,
+  "file": "s/trading01/040.jpg"
+ },
+ {
+  "day": 21,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 21,
+  "title": "بعد الخسارة، توقّف",
+  "fixed": false,
+  "file": "s/trading01/041.jpg"
+ },
+ {
+  "day": 21,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 4,
+  "title": "وش هو زوج العملات؟",
+  "fixed": false,
+  "file": "s/trading01/042.jpg"
+ },
+ {
+  "day": 22,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 22,
+  "title": "الدعم والمقاومة مناطق",
+  "fixed": false,
+  "file": "s/trading01/043.jpg"
+ },
+ {
+  "day": 22,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 6,
+  "title": "خسرت 50%؟",
+  "fixed": false,
+  "file": "s/trading01/044.jpg"
+ },
+ {
+  "day": 23,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 23,
+  "title": "الاتجاه صديقك",
+  "fixed": false,
+  "file": "s/trading01/045.jpg"
+ },
+ {
+  "day": 23,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 7,
+  "title": "وش هو الشارت؟",
+  "fixed": false,
+  "file": "s/trading01/046.jpg"
+ },
+ {
+  "day": 24,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 24,
+  "title": "الطمع يخرّب الخطة",
+  "fixed": false,
+  "file": "s/trading01/047.jpg"
+ },
+ {
+  "day": 24,
+  "slot": "ليل",
+  "set": "t1",
+  "num": 6,
+  "title": "قبل أول صفقة تأكّد من",
+  "fixed": true,
+  "file": "s/trading01/048.jpg"
+ },
+ {
+  "day": 25,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 25,
+  "title": "خذ التجريبي بجدّية",
+  "fixed": true,
+  "file": "s/trading01/049.jpg"
+ },
+ {
+  "day": 25,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 8,
+  "title": "قبل أول صفقة",
+  "fixed": false,
+  "file": "s/trading01/050.jpg"
+ },
+ {
+  "day": 26,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 26,
+  "title": "الجودة قبل العدد",
+  "fixed": false,
+  "file": "s/trading01/051.jpg"
+ },
+ {
+  "day": 26,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 9,
+  "title": "قاعدة اليوم",
+  "fixed": false,
+  "file": "s/trading01/052.jpg"
+ },
+ {
+  "day": 27,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 27,
+  "title": "ثبّت قواعدك",
+  "fixed": false,
+  "file": "s/trading01/053.jpg"
+ },
+ {
+  "day": 27,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 10,
+  "title": "وش هي الشمعة؟",
+  "fixed": false,
+  "file": "s/trading01/054.jpg"
+ },
+ {
+  "day": 28,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 28,
+  "title": "الربح المضمون وهم",
+  "fixed": false,
+  "file": "s/trading01/055.jpg"
+ },
+ {
+  "day": 28,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 11,
+  "title": "وش أول شي تتعلمه؟",
+  "fixed": false,
+  "file": "s/trading01/056.jpg"
+ },
+ {
+  "day": 29,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 29,
+  "title": "الشمعة تحكي قصة",
+  "fixed": true,
+  "file": "s/trading01/057.jpg"
+ },
+ {
+  "day": 29,
+  "slot": "ليل",
+  "set": "t1",
+  "num": 7,
+  "title": "الخسارة ليست فشلًا",
+  "fixed": false,
+  "file": "s/trading01/058.jpg"
+ },
+ {
+  "day": 30,
+  "slot": "ظهر",
+  "set": "b1",
+  "num": 30,
+  "title": "التداول مهارة",
+  "fixed": false,
+  "file": "s/trading01/059.jpg"
+ },
+ {
+  "day": 30,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 12,
+  "title": "جهّز دفتر صفقات",
+  "fixed": false,
+  "file": "s/trading01/060.jpg"
+ },
+ {
+  "day": 31,
+  "slot": "ظهر",
+  "set": "d1",
+  "num": 13,
+  "title": "وش يعني اتجاه؟",
+  "fixed": false,
+  "file": "s/trading01/061.jpg"
+ },
+ {
+  "day": 31,
+  "slot": "ليل",
+  "set": "d1",
+  "num": 14,
+  "title": "لا تطارد السعر",
+  "fixed": false,
+  "file": "s/trading01/062.jpg"
+ },
+ {
+  "day": 32,
+  "slot": "ظهر",
+  "set": "d1",
+  "num": 15,
+  "title": "وش هو الدعم؟",
+  "fixed": false,
+  "file": "s/trading01/063.jpg"
+ },
+ {
+  "day": 32,
+  "slot": "ليل",
+  "set": "t1",
+  "num": 8,
+  "title": "فكّر قبل أن تتداول",
+  "fixed": true,
+  "file": "s/trading01/064.jpg"
+ },
+ {
+  "day": 33,
+  "slot": "ظهر",
+  "set": "d1",
+  "num": 16,
+  "title": "من المعلومة للتطبيق",
+  "fixed": true,
+  "file": "s/trading01/065.jpg"
+ }
+]
