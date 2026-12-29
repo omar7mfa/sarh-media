@@ -1,0 +1,3122 @@
+{
+ "account": "17841419662970033",
+ "username": "sarh.trading",
+ "slots": [
+  {
+   "time": "2026-12-30T11:47:00+03:00",
+   "kind": "story",
+   "id": "001-ready",
+   "title": "الخطة قبل الصفقة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/001/ready.jpg"
+   }
+  },
+  {
+   "time": "2026-12-30T13:00:00+03:00",
+   "kind": "reel",
+   "id": "10",
+   "code": "SL",
+   "title": "وقف الخسارة… ليش قبل الدخول؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/10/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/10/reel-cover.jpg",
+    "caption": "وقف الخسارة يتحدد قبل ما تدخل، مو بعد ما ينزل السعر.\nهو المستوى اللي تطلع عنده إذا مشى السعر ضدك، وممكن يختلف سعر التنفيذ.\nاحفظه وارجع له وقت ما تحتاجه.\n#صرح #وقف_الخسارة #إدارة_المخاطر #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2026-12-30T17:00:00+03:00",
+   "kind": "carousel",
+   "id": "10",
+   "title": "الاستبنة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/10/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/10/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/10/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/10/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/10/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/10/slide-6.jpg"
+    ],
+    "caption": "متى آخر مرّة شيّكت على ضغط الاستبنة؟\nوطلعت مليانة ولا فاضية؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #وقف_الخسارة #إدارة_المخاطر #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2026-12-30T21:00:00+03:00",
+   "kind": "reel",
+   "id": "30",
+   "code": "C4",
+   "title": "تدرّب قبل لا تخاطر",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/30/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/30/reel-cover.jpg",
+    "caption": "الحساب التجريبي يعلّمك المنصة والأوامر بفلوس وهمية.\nبس مشاعرك مع الفلوس الحقيقية بتكون مختلفة، فلا تستعجل.\nأرسله لواحد توّه بيبدأ.\n#صرح #حساب_تجريبي #أساسيات_التداول #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2026-12-30T21:47:00+03:00",
+   "kind": "story",
+   "id": "001-character",
+   "title": "نسيت شي يا فهد؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/001/character.jpg"
+   }
+  },
+  {
+   "time": "2026-12-31T11:47:00+03:00",
+   "kind": "story",
+   "id": "002-ready",
+   "title": "حدد وقت للتعلّم",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/002/ready.jpg"
+   }
+  },
+  {
+   "time": "2026-12-31T13:00:00+03:00",
+   "kind": "carousel",
+   "id": "30",
+   "title": "مواقف ريم",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/30/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/30/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/30/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/30/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/30/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/30/slide-6.jpg"
+    ],
+    "caption": "وش الشي اللي كنت تضبطه لحالك، وأول ما شافك أحد خرب؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #حساب_تجريبي #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2026-12-31T17:00:00+03:00",
+   "kind": "reel",
+   "id": "34",
+   "code": "A05",
+   "title": "نسبة 1:3… يعني ربح أكيد؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/34/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/34/reel-cover.jpg",
+    "caption": "نسبة 1:3 تقارن الخسارة المحتملة بالربح المحتمل.\nبس ما تقول كم مرة بتنجح، ولا تحسب التكاليف.\nأرسله لواحد يحسب إن 1:3 ربح أكيد.\n#صرح #العائد_والمخاطرة #إدارة_المخاطر #وعي_مالي\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2026-12-31T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "34",
+   "title": "باقات ريم",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/34/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/34/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/34/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/34/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/34/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/34/slide-6.jpg"
+    ],
+    "caption": "لو زادت تكلفة الباقة إلى ١٢ ريال وسعرها بقى ٤٠،\nكم باقة من العشر تغطّي التكلفة؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #العائد_والمخاطرة #إدارة_المخاطر #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2026-12-31T21:47:00+03:00",
+   "kind": "story",
+   "id": "002-character",
+   "title": "مع كل قهوة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/002/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-02T11:47:00+03:00",
+   "kind": "story",
+   "id": "003-ready",
+   "title": "الشاشة المطفأة قرار",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/003/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-02T21:47:00+03:00",
+   "kind": "story",
+   "id": "003-character",
+   "title": "خلصنا لليوم",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/003/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-03T09:00:00+03:00",
+   "kind": "reel",
+   "id": "40",
+   "code": "A04",
+   "title": "اللوت… وش يعني؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/40/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/40/reel-cover.jpg",
+    "caption": "اللوت هو وحدة قياس حجم صفقتك.\nاحسب كم تقبل تخسر أول، وبعدها حدد اللوت.\nاحفظه وارجع له وقت ما تحتاجه.\n#صرح #اللوت #حجم_الصفقة #إدارة_المخاطر\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-03T11:47:00+03:00",
+   "kind": "story",
+   "id": "004-ready",
+   "title": "الخسارة واردة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/004/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-03T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "40",
+   "title": "موية فهد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/40/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/40/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/40/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/40/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/40/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/40/slide-6.jpg"
+    ],
+    "caption": "وش أغرب طلب وصلك أكثر من اللي تبي؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #اللوت #حجم_الصفقة #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-01-03T21:47:00+03:00",
+   "kind": "story",
+   "id": "004-character",
+   "title": "ليه تكرمشها؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/004/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-04T09:00:00+03:00",
+   "kind": "reel",
+   "id": "46",
+   "code": "A01",
+   "title": "نفس المبلغ… وطريقتين",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/46/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/46/reel-cover.jpg",
+    "caption": "نفس المبلغ، بس طريقتين.\nالاستثمار يحتاج صبر، والتداول يحتاج مهارة ومتابعة، والاثنين فيهم مخاطرة.\nأنت أقرب لفهد ولا سعد؟\n#صرح #التداول #الاستثمار #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-04T11:47:00+03:00",
+   "kind": "story",
+   "id": "005-ready",
+   "title": "الصبر جزء من الخطة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/005/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-04T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "46",
+   "title": "نفس الألف",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/46/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/46/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/46/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/46/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/46/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/46/slide-6.jpg"
+    ],
+    "caption": "لو معك ألف اليوم، تزرعها ولا تبيع وتشتري فيها؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #التداول #الاستثمار #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-01-04T21:47:00+03:00",
+   "kind": "story",
+   "id": "005-character",
+   "title": "تشبهها بس مو هي",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/005/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-05T09:00:00+03:00",
+   "kind": "reel",
+   "id": "07",
+   "code": "B5",
+   "title": "خسرت نص حسابك؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/07/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/07/reel-cover.jpg",
+    "caption": "لو خسر الحساب 50%، يحتاج 100% عشان يرجع. ولو خسر 20%، يحتاج 25%.\nكل ما كبرت الخسارة، صار الرجوع أصعب.\n#صرح #تراجع_الحساب #إدارة_المخاطر #عقلية_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-05T11:47:00+03:00",
+   "kind": "story",
+   "id": "006-ready",
+   "title": "وش هي المقاومة؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/006/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-05T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "07",
+   "title": "نزل ٥٠٪ وطلع ٥٠٪",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/07/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/07/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/07/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/07/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/07/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/07/slide-6.jpg"
+    ],
+    "caption": "طيب لو عكسناها؟\nعطر بـ٢٠٠، زاد ٥٠٪ وبعدين نزل ٥٠٪. كم صار؟\n\nمثال حسابي افتراضي. محتوى توعوي، وليس توصية.\n#صرح #وعي_مالي #إدارة_المخاطر #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-01-05T21:47:00+03:00",
+   "kind": "story",
+   "id": "006-character",
+   "title": "ليه يرجع من هنا؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/006/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-06T09:00:00+03:00",
+   "kind": "reel",
+   "id": "49",
+   "code": "B1",
+   "title": "الشمعة… وش تقول لك؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/49/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/49/reel-cover.jpg",
+    "caption": "كل شمعة تلخّص حركة السعر في فترة معيّنة: وين فتح، ووين سكّر، ووين وصل.\nتقول لك وش صار، مو وش بيصير.\nاحفظه وارجع له وقت ما تحتاجه.\n#صرح #الشموع_اليابانية #التحليل_الفني #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-06T11:47:00+03:00",
+   "kind": "story",
+   "id": "007-ready",
+   "title": "رأس مالك أولًا",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/007/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-06T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "49",
+   "title": "محفظة سعد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/49/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/49/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/49/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/49/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/49/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/49/slide-6.jpg"
+    ],
+    "caption": "تتذكّر كم كان معك كاش أول اليوم، ولا لازم تفتح محفظتك؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #الشموع_اليابانية #التحليل_الفني #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-01-06T21:47:00+03:00",
+   "kind": "story",
+   "id": "007-character",
+   "title": "كم مستعد تخسر؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/007/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-07T09:00:00+03:00",
+   "kind": "reel",
+   "id": "47",
+   "code": "B3",
+   "title": "ليش السعر يرتد من نفس المكان؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/47/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/47/reel-cover.jpg",
+    "caption": "الدعم والمقاومة مناطق سبق وتفاعل معها السعر، مو خطوط بالمللي.\nممكن يرتد منها، وممكن يكسرها.\n#صرح #الدعم_والمقاومة #التحليل_الفني #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-07T11:47:00+03:00",
+   "kind": "story",
+   "id": "008-ready",
+   "title": "ابدأ بالأساس",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/008/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-07T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "47",
+   "title": "موجة فهد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/47/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/47/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/47/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/47/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/47/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/47/slide-6.jpg"
+    ],
+    "caption": "وش أكثر موقف قلت فيه «مستحيل يصير»، وصار؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #الدعم_والمقاومة #التحليل_الفني #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-01-07T21:47:00+03:00",
+   "kind": "story",
+   "id": "008-character",
+   "title": "ليه قرب يخلص؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/008/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-09T11:47:00+03:00",
+   "kind": "story",
+   "id": "009-ready",
+   "title": "تعلّم قبل ما تتداول",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/009/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-09T21:47:00+03:00",
+   "kind": "story",
+   "id": "009-character",
+   "title": "صدم وهو بمكانه",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/009/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-10T09:00:00+03:00",
+   "kind": "reel",
+   "id": "43",
+   "code": "C5",
+   "title": "السوق هادي… ولا مطبات؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/43/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/43/reel-cover.jpg",
+    "caption": "التذبذب العالي يعني حركة أكبر، والخسارة ممكن تكون أسرع مثل الربح.\nكل ما زاد التذبذب، زاد احتياطك.\nللمزيد من التبسيط، رابط البايو.\n#صرح #التذبذب #إدارة_المخاطر #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-10T11:47:00+03:00",
+   "kind": "story",
+   "id": "010-ready",
+   "title": "جرّب حساب تجريبي",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/010/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-10T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "43",
+   "title": "جاكيت سعد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/43/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/43/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/43/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/43/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/43/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/43/slide-6.jpg"
+    ],
+    "caption": "وش الشي اللي نسيت تاخذه في سفرة، وندمت عليه؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #التذبذب #إدارة_المخاطر #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-01-10T21:47:00+03:00",
+   "kind": "story",
+   "id": "010-character",
+   "title": "بروفة قبل العزيمة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/010/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-11T09:00:00+03:00",
+   "kind": "reel",
+   "id": "44",
+   "code": "B4",
+   "title": "السوق رايح وين؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/44/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/44/reel-cover.jpg",
+    "caption": "قمم وقيعان أعلى؟ صاعد. قمم وقيعان أدنى؟ هابط. بين حدّين؟ عرضي.\nوالاتجاه يوصف اللي صار، ما يضمن اللي جاي.\nاحفظه وارجع له وقت ما تحتاجه.\n#صرح #اتجاه_السوق #التحليل_الفني #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-11T11:47:00+03:00",
+   "kind": "story",
+   "id": "011-ready",
+   "title": "البساطة تكسب",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/011/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-11T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "44",
+   "title": "درجات ريم",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/44/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/44/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/44/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/44/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/44/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/44/slide-6.jpg"
+    ],
+    "caption": "وش الشي اللي حسيت إنك تتراجع فيه، وطلعت تتحسّن؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #اتجاه_السوق #التحليل_الفني #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-01-11T21:47:00+03:00",
+   "kind": "story",
+   "id": "011-character",
+   "title": "يعرف وش بيده",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/011/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-12T09:00:00+03:00",
+   "kind": "reel",
+   "id": "20",
+   "code": "B2",
+   "title": "نازل ولا طالع؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/20/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/20/reel-cover.jpg",
+    "caption": "ممكن اثنين يشوفون نفس السوق، واحد يقول نازل والثاني يقول طالع، والاثنين صح.\nالفرق في الإطار الزمني، فشوفه قبل ما تحكم.\nأي إطار زمني تشوفه أكثر؟\n#صرح #الإطار_الزمني #التحليل_الفني #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-12T11:47:00+03:00",
+   "kind": "story",
+   "id": "012-ready",
+   "title": "خفف التشتيت",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/012/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-12T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "20",
+   "title": "طريق ريم",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/20/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/20/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/20/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/20/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/20/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/20/slide-6.jpg"
+    ],
+    "caption": "وش أطول مشوار بدأ بجملة «ربع ساعة وأوصل»؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #الإطار_الزمني #التحليل_الفني #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-01-12T21:47:00+03:00",
+   "kind": "story",
+   "id": "012-character",
+   "title": "وين اختفى السعر؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/012/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-13T09:00:00+03:00",
+   "kind": "reel",
+   "id": "29",
+   "code": "C1",
+   "title": "وصلت ربح… وش تسوي؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/29/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/29/reel-cover.jpg",
+    "caption": "هدف الربح (Take Profit) يتحدد قبل الدخول، مو وأنت متحمس.\nما يضمن إن السعر يوصله، بس تعرف وين تطلع.\nتحدد هدفك قبل الدخول ولا بعده؟\n#صرح #هدف_الربح #خطة_التداول #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-13T11:47:00+03:00",
+   "kind": "story",
+   "id": "013-ready",
+   "title": "السوق ما يطير",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/013/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-13T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "29",
+   "title": "كاميرا فهد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/29/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/29/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/29/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/29/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/29/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/29/slide-6.jpg"
+    ],
+    "caption": "قد جاك عرض على شي تبيعه، وقلت «يمكن يجي أحسن»؟\nوش صار؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #هدف_الربح #خطة_التداول #عقلية_التداول"
+   }
+  },
+  {
+   "time": "2027-01-13T21:47:00+03:00",
+   "kind": "story",
+   "id": "013-character",
+   "title": "راحت عليك؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/013/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-14T09:00:00+03:00",
+   "kind": "reel",
+   "id": "15",
+   "code": "C2",
+   "title": "ليش فيه سعرين؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/15/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/15/reel-cover.jpg",
+    "caption": "سعر تبيع عليه (Bid)، وسعر تشتري عليه (Ask).\nوالفرق بينهم السبريد، وهو من تكلفة دخولك.\nللمزيد من التبسيط، رابط البايو.\n#صرح #السبريد #أساسيات_التداول #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-14T11:47:00+03:00",
+   "kind": "story",
+   "id": "014-ready",
+   "title": "وش يعني تذبذب؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/014/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-14T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "15",
+   "title": "جوال نورة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/15/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/15/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/15/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/15/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/15/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/15/slide-6.jpg"
+    ],
+    "caption": "قد سألت عن سعر جوالك المستعمل، وصدمك الرقم؟\n\nمثال افتراضي. محتوى توعوي، وليس توصية.\n#صرح #السبريد #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-01-14T21:47:00+03:00",
+   "kind": "story",
+   "id": "014-character",
+   "title": "الموج اليوم أقوى",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/014/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-16T11:47:00+03:00",
+   "kind": "story",
+   "id": "015-ready",
+   "title": "سجّل كل صفقة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/015/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-16T21:47:00+03:00",
+   "kind": "story",
+   "id": "015-character",
+   "title": "حتى الصيانة مسجّلها",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/015/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-17T09:00:00+03:00",
+   "kind": "reel",
+   "id": "19",
+   "code": "C3",
+   "title": "ليش السعر طار فجأة؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/19/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/19/reel-cover.jpg",
+    "caption": "أحيانًا السبب خبر اقتصادي وقته معروف من قبل.\nشيك التقويم الاقتصادي قبل ما تدخل، مو بعد.\nأرسله لواحد ما يشيك الأخبار.\n#صرح #التقويم_الاقتصادي #أخبار_اقتصادية #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-17T11:47:00+03:00",
+   "kind": "story",
+   "id": "016-ready",
+   "title": "وش أصعب شي عليك؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/016/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-17T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "19",
+   "title": "سيارة فهد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/19/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/19/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/19/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/19/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/19/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/19/slide-6.jpg"
+    ],
+    "caption": "كم مرّة غسلت سيارتك وجاها الغبار بنفس اليوم؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #التقويم_الاقتصادي #إدارة_المخاطر #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-01-17T21:47:00+03:00",
+   "kind": "story",
+   "id": "016-character",
+   "title": "وش أصعب عليك بالتداول؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/016/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-18T09:00:00+03:00",
+   "kind": "reel",
+   "id": "48",
+   "code": "A02",
+   "title": "وش يصير لما تضغط «شراء»؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/48/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/48/reel-cover.jpg",
+    "caption": "ورا ضغطة «شراء» خطوات: الزوج، واللوت، والأمر، والتنفيذ.\nوأول ما تفتح الصفقة، تشوف أثر السبريد.\n#صرح #السبريد #اللوت #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-18T11:47:00+03:00",
+   "kind": "story",
+   "id": "017-ready",
+   "title": "الصورة الكبيرة أولًا",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/017/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-18T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "48",
+   "title": "حلاقة فهد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/48/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/48/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/48/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/48/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/48/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/48/slide-6.jpg"
+    ],
+    "caption": "وش أغرب قصّة شعر طلعت لك من الحلاق؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #أوامر_التداول #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-01-18T21:47:00+03:00",
+   "kind": "story",
+   "id": "017-character",
+   "title": "من فوق تشوف أوضح",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/017/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-19T09:00:00+03:00",
+   "kind": "reel",
+   "id": "01",
+   "code": "C7",
+   "title": "الكل دخل… أدخل؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/01/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/01/reel-cover.jpg",
+    "caption": "إذا دخلت لأن الكل دخل، هذا خوف إن الفرصة تفوتك (FOMO)، مو خطة.\nمو في خطتك؟ خلّها تروح.\nأرسله لواحد يدخل ورا القروبات.\n#صرح #الخوف_من_الفوات #عقلية_التداول #خطة_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-19T11:47:00+03:00",
+   "kind": "story",
+   "id": "018-ready",
+   "title": "لا تخاطر بما لا تتحمّل خسارته",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/018/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-19T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "01",
+   "title": "آخر غرفة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/01/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/01/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/01/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/01/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/01/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/01/slide-6.jpg"
+    ],
+    "caption": "تخيّل إن تنبيه «آخر غرفة» اختفى. للحين ودك فيها؟\nقبل تستعجل، تأكد إنها تناسبك من الأساس.\n\nاحفظها لحجزك الجاي.\nمحتوى توعوي، وليس توصية.\n\n#صرح #وعي_مالي #اتخاذ_القرار #الخوف_من_الفوات"
+   }
+  },
+  {
+   "time": "2027-01-19T21:47:00+03:00",
+   "kind": "story",
+   "id": "018-character",
+   "title": "ظرف البيت ما ينلمس",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/018/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-20T09:00:00+03:00",
+   "kind": "reel",
+   "id": "25",
+   "code": "C10",
+   "title": "ما دخلت اليوم؟ هذا قرار",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/25/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/25/reel-cover.jpg",
+    "caption": "ما فيه فرصة واضحة حسب خطتك؟ عدم الدخول قرار بحد ذاته.\nمو لازم تتداول كل يوم.\nوش اللي يخليك تقول: اليوم لا؟\n#صرح #الانضباط #عقلية_التداول #خطة_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-20T11:47:00+03:00",
+   "kind": "story",
+   "id": "019-ready",
+   "title": "الخسارة جزء من الطريق",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/019/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-20T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "25",
+   "title": "سيارة سعد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/25/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/25/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/25/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/25/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/25/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/25/slide-6.jpg"
+    ],
+    "caption": "وش آخر شي كنت بتشتريه بس لأنك تعبت وأنت تدوّر؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #الانضباط #عقلية_التداول #خطة_التداول"
+   }
+  },
+  {
+   "time": "2027-01-20T21:47:00+03:00",
+   "kind": "story",
+   "id": "019-character",
+   "title": "لحقها وهي نقط",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/019/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-21T09:00:00+03:00",
+   "kind": "reel",
+   "id": "06",
+   "code": "C6",
+   "title": "خسرت… وتبي ترجعها؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/06/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/06/reel-cover.jpg",
+    "caption": "بعد الخسارة تجيك رغبة ترجّعها الحين، وترفع الحجم. هذا التداول الانتقامي.\nوقّف شوي، وارجع لما تهدأ.\n#صرح #التداول_الانتقامي #عقلية_التداول #إدارة_المخاطر\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-21T11:47:00+03:00",
+   "kind": "story",
+   "id": "020-ready",
+   "title": "راجع تجربتك",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/020/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-21T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "06",
+   "title": "الرد وأنت معصّب",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/06/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/06/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/06/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/06/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/06/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/06/slide-6.jpg"
+    ],
+    "caption": "في المسوّدة، فهد حكم على نيّة سعد. وفي الصباح، شرح وش زعّله ووش يبي منه المرّة الجاية.\nكم رسالة تمنّيت لو خلّيتها مسوّدة؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #عقلية_التداول #الانضباط #اتخاذ_القرار"
+   }
+  },
+  {
+   "time": "2027-01-21T21:47:00+03:00",
+   "kind": "story",
+   "id": "020-character",
+   "title": "وين كانت الغلطة؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/020/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-23T11:47:00+03:00",
+   "kind": "story",
+   "id": "021-ready",
+   "title": "الاستمرارية تغلب الحماس",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/021/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-23T21:47:00+03:00",
+   "kind": "story",
+   "id": "021-character",
+   "title": "مشية قصيرة كل يوم",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/021/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-24T09:00:00+03:00",
+   "kind": "reel",
+   "id": "21",
+   "code": "C8",
+   "title": "تقفل الرابحة بدري؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/21/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/21/reel-cover.jpg",
+    "caption": "تقفل الربح بسرعة، وتصبر على الخسارة؟ كذا تصير أرباحك صغيرة وخسايرك كبيرة.\nخلّ وقفك وهدفك يقررون، مو شعورك.\nوش أصعب عليك: تقفل الخسارة ولا تنتظر الهدف؟\n#صرح #عقلية_التداول #إدارة_المخاطر #خطة_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-24T11:47:00+03:00",
+   "kind": "story",
+   "id": "022-ready",
+   "title": "وش هو وقف الخسارة؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/022/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-24T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "21",
+   "title": "نعناع نورة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/21/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/21/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/21/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/21/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/21/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/21/slide-6.jpg"
+    ],
+    "caption": "عندك نبتة تسقيها وأنت عارف إنها ما بترجع؟\nكم لها وأنت تقول «يمكن»؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #عقلية_التداول #إدارة_المخاطر #خطة_التداول"
+   }
+  },
+  {
+   "time": "2027-01-24T21:47:00+03:00",
+   "kind": "story",
+   "id": "022-character",
+   "title": "ليه فيه سور هنا؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/022/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-25T09:00:00+03:00",
+   "kind": "reel",
+   "id": "36",
+   "code": "D5",
+   "title": "وقف يمشي مع السعر؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/36/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/36/reel-cover.jpg",
+    "caption": "الوقف المتحرك (Trailing Stop) يمشي ورا السعر إذا مشى معك، وما يرجع.\nممكن يحمي جزء من ربحك، بس ما يلغي المخاطرة، وسعر التنفيذ ممكن يختلف.\nللمزيد من التبسيط، رابط البايو.\n#صرح #الوقف_المتحرك #إدارة_المخاطر #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-25T11:47:00+03:00",
+   "kind": "story",
+   "id": "023-ready",
+   "title": "لا تطارد السعر",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/023/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-25T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "36",
+   "title": "شنطة نورة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/36/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/36/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/36/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/36/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/36/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/36/slide-6.jpg"
+    ],
+    "caption": "لو كنت مكانها، تبيعها على ٥٠٠ ولا تنتظر؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #الوقف_المتحرك #إدارة_المخاطر #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-01-25T21:47:00+03:00",
+   "kind": "story",
+   "id": "023-character",
+   "title": "فهد اختار مكانه",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/023/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-26T09:00:00+03:00",
+   "kind": "reel",
+   "id": "03",
+   "code": "C9",
+   "title": "ليش تكرر نفس الغلطة؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/03/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/03/reel-cover.jpg",
+    "caption": "ليش دخلت؟ وين طلعت؟ ووش حسيت وقتها؟\nاكتبها بعد كل صفقة، وبعد شهر بتشوف وش يتكرر.\nاحفظه، وابدأ سجلك اليوم.\n#صرح #سجل_التداول #عقلية_التداول #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-26T11:47:00+03:00",
+   "kind": "story",
+   "id": "024-ready",
+   "title": "بعد 3 أرباح، انتبه",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/024/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-26T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "03",
+   "title": "الرجعة للنادي",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/03/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/03/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/03/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/03/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/03/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/03/slide-6.jpg"
+    ],
+    "caption": "يوم واحد فاتك، وصار أسبوعين؟\nلا تنتظر بداية أسبوع جديد، ارجع بأقرب موعد يناسبك.\n\nسجّل متى غبت، وش أخّر رجعتك، ومتى رجعت. مع الوقت بتلاحظ وش يتكرّر.\nمحتوى توعوي، وليس توصية.\n\n#صرح #الالتزام #الانضباط #بناء_العادات"
+   }
+  },
+  {
+   "time": "2027-01-26T21:47:00+03:00",
+   "kind": "story",
+   "id": "024-character",
+   "title": "كورة أثقل بعد الفوز؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/024/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-27T09:00:00+03:00",
+   "kind": "reel",
+   "id": "22",
+   "code": "D1",
+   "title": "وش الفرق؟ Balance / Equity",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/22/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/22/reel-cover.jpg",
+    "caption": "الرصيد (Balance) ما يحسب صفقاتك المفتوحة، والـ Equity يحسبها.\nمثال افتراضي: رصيد 1,000 وصفقة خسرانة 50، يعني الـ Equity صار 950.\nللمزيد من التبسيط، رابط البايو.\n#صرح #أساسيات_التداول #إدارة_المخاطر #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-27T11:47:00+03:00",
+   "kind": "story",
+   "id": "025-ready",
+   "title": "المهارة تنبني بالوقت",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/025/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-27T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "22",
+   "title": "عزيمة فهد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/22/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/22/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/22/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/22/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/22/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/22/slide-6.jpg"
+    ],
+    "caption": "كم مرّة شفت رصيدك وحسّيت إنك مرتاح، وبعدها تذكّرت فاتورة؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #أساسيات_التداول #إدارة_المخاطر #وعي_مالي"
+   }
+  },
+  {
+   "time": "2027-01-27T21:47:00+03:00",
+   "kind": "story",
+   "id": "025-character",
+   "title": "ما كبرت بيوم",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/025/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-28T09:00:00+03:00",
+   "kind": "reel",
+   "id": "32",
+   "code": "D2",
+   "title": "طلبت سعر… وجاك غيره؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/32/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/32/reel-cover.jpg",
+    "caption": "طلبت سعر، وتنفّذ أمرك على سعر ثاني؟ هذا الانزلاق السعري (Slippage).\nيكثر وقت الأخبار، وممكن يكون لصالحك أو ضدك.\n#صرح #الانزلاق_السعري #أساسيات_التداول #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-28T11:47:00+03:00",
+   "kind": "story",
+   "id": "026-ready",
+   "title": "ودّك تتعلم من الصفر؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/026/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-28T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "32",
+   "title": "تذكرة نورة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/32/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/32/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/32/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/32/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/32/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/32/slide-6.jpg"
+    ],
+    "caption": "وش أكثر حجز تغيّر سعره عليك في آخر لحظة؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #الانزلاق_السعري #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-01-28T21:47:00+03:00",
+   "kind": "story",
+   "id": "026-character",
+   "title": "قبل تتحرّك، اضبط المراية",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/026/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-30T11:47:00+03:00",
+   "kind": "story",
+   "id": "027-ready",
+   "title": "صفِّ ذهنك قبل السوق",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/027/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-30T21:47:00+03:00",
+   "kind": "story",
+   "id": "027-character",
+   "title": "حطّت الجوال على جنب",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/027/character.jpg"
+   }
+  },
+  {
+   "time": "2027-01-31T09:00:00+03:00",
+   "kind": "reel",
+   "id": "08",
+   "code": "D3",
+   "title": "تدخل السوق بدون خطة؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/08/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/08/reel-cover.jpg",
+    "caption": "متى تدخل؟ متى تطلع؟ وكم تخاطر؟\nإذا ما عندك جواب مكتوب، كل صفقة بتبدأها من الصفر.\nاحفظ الأسئلة الثلاثة، وجاوبها قبل ما تدخل.\n#صرح #خطة_التداول #الانضباط #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-01-31T11:47:00+03:00",
+   "kind": "story",
+   "id": "028-ready",
+   "title": "٣ أخطاء يقع فيها المبتدئ",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/028/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-01-31T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "08",
+   "title": "ثلاث أغراض بس",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/08/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/08/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/08/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/08/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/08/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/08/slide-6.jpg"
+    ],
+    "caption": "من الثمانية اللي اشترتها ريم، غرضين بس كانت ناوية تشتريهم.\nوش أغرب شي رجعت فيه وأنت رايح لغرض واحد؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #خطة_التداول #الانضباط #وعي_مالي"
+   }
+  },
+  {
+   "time": "2027-01-31T21:47:00+03:00",
+   "kind": "story",
+   "id": "028-character",
+   "title": "وين عدّة الكشتة؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/028/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-01T09:00:00+03:00",
+   "kind": "reel",
+   "id": "17",
+   "code": "D4",
+   "title": "ربحت خمس ورا بعض؟ انتبه",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/17/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/17/reel-cover.jpg",
+    "caption": "بعد سلسلة أرباح، سهل تحس إنك ما تغلط، وتكبّر الحجم وتشيل الوقف.\nوصفقة وحدة ممكن تاكل اللي قبلها. خلّك على نفس قواعدك.\n#صرح #الثقة_الزائدة #عقلية_التداول #إدارة_المخاطر\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-01T11:47:00+03:00",
+   "kind": "story",
+   "id": "029-ready",
+   "title": "السوق مرآة لك",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/029/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-01T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "17",
+   "title": "كبسة سعد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/17/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/17/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/17/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/17/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/17/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/17/slide-6.jpg"
+    ],
+    "caption": "وش الطبخة اللي تقدر تسويها على البركة؟\nووش اللي لازم تمشي فيها على المقادير؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #الانضباط #إدارة_المخاطر #عقلية_التداول"
+   }
+  },
+  {
+   "time": "2027-02-01T21:47:00+03:00",
+   "kind": "story",
+   "id": "029-character",
+   "title": "المراية ما تجامل",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/029/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-02T09:00:00+03:00",
+   "kind": "reel",
+   "id": "31",
+   "code": "E2",
+   "title": "قالوا لك ادخل؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/31/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/31/reel-cover.jpg",
+    "caption": "نصيحة المجلس ما تعرف رصيدك، ولا كم تقدر تتحمّل.\nقبل أي دخول: ليش تدخل؟ وين تطلع؟ وكم تخاطر؟\nكم مرة دخلت لأن أحد قال لك؟\n#صرح #وقف_الخسارة #خطة_التداول #عقلية_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-02T11:47:00+03:00",
+   "kind": "story",
+   "id": "030-ready",
+   "title": "وش يعني سيولة؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/030/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-02T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "31",
+   "title": "كنبة فهد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/31/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/31/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/31/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/31/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/31/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/31/slide-6.jpg"
+    ],
+    "caption": "وش الشي اللي اشتريته لأن خويك مدحه، وطلع ما يناسبك؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #عقلية_التداول #خطة_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-02T21:47:00+03:00",
+   "kind": "story",
+   "id": "030-character",
+   "title": "مين يشتري الساعة؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/030/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-03T09:00:00+03:00",
+   "kind": "reel",
+   "id": "37",
+   "code": "E3",
+   "title": "وش يحرّك السعر؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/37/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/37/reel-cover.jpg",
+    "caption": "السعر يتأثر بالعرض والطلب، مثل حراج التمور بالضبط.\nزاد الطلب والعرض ثابت؟ غالبًا يرتفع. وزاد العرض والطلب ثابت؟ غالبًا ينزل.\n#صرح #العرض_والطلب #أساسيات_التداول #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-03T11:47:00+03:00",
+   "kind": "story",
+   "id": "031-ready",
+   "title": "اعرف أوقات السوق",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/031/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-03T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "37",
+   "title": "فقع سعد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/37/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/37/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/37/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/37/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/37/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/37/slide-6.jpg"
+    ],
+    "caption": "وش الشي اللي شريته غالي، ولقيته أرخص بعدها بأسبوعين؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #العرض_والطلب #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-03T21:47:00+03:00",
+   "kind": "story",
+   "id": "031-character",
+   "title": "ليه الشارع هادي الحين؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/031/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-04T09:00:00+03:00",
+   "kind": "reel",
+   "id": "50",
+   "code": "E4",
+   "title": "تحرّك شوي… كم يعني؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/50/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/50/reel-cover.jpg",
+    "caption": "النقطة (Pip) هي وحدة قياس حركة السعر في الفوركس.\nمثال افتراضي على EUR/USD: من 1.1000 إلى 1.1005 يعني 5 نقاط. ومكان النقطة يختلف في بعض الأزواج، وقيمتها حسب الزوج وحجم اللوت.\nاحفظه وارجع له وقت ما تحتاجه.\n#صرح #النقطة #الفوركس #أساسيات_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-04T11:47:00+03:00",
+   "kind": "story",
+   "id": "032-ready",
+   "title": "ابدأ بخطة بسيطة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/032/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-04T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "50",
+   "title": "قفزة نورة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/50/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/50/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/50/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/50/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/50/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/50/slide-6.jpg"
+    ],
+    "caption": "وش آخر رقم شخصي كسرته، حتى لو كان الفرق بسيط؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #النقطة #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-04T21:47:00+03:00",
+   "kind": "story",
+   "id": "032-character",
+   "title": "قطعة قطعة يا فهد",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/032/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-06T11:47:00+03:00",
+   "kind": "story",
+   "id": "033-ready",
+   "title": "الأخبار تحرّك السوق",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/033/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-06T21:47:00+03:00",
+   "kind": "story",
+   "id": "033-character",
+   "title": "أخذ المظلّة قبل يطلع",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/033/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-07T09:00:00+03:00",
+   "kind": "reel",
+   "id": "35",
+   "code": "E5",
+   "title": "ليش السوق نايم؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/35/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/35/reel-cover.jpg",
+    "caption": "سوق الفوركس يمشي على جلسات: آسيا، ثم لندن، ثم نيويورك.\nتداخل لندن ونيويورك غالبًا الأنشط، بس النشاط ما يضمن فرصة.\nأي جلسة تتابعها أكثر؟\n#صرح #جلسات_التداول #الفوركس #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-07T11:47:00+03:00",
+   "kind": "story",
+   "id": "034-ready",
+   "title": "وش يعني تداول؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/034/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-07T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "35",
+   "title": "سمك فهد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/35/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/35/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/35/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/35/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/35/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/35/slide-6.jpg"
+    ],
+    "caption": "وش المكان اللي يتغيّر عليك تمامًا إذا رحت له بوقت ثاني؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #جلسات_التداول #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-07T21:47:00+03:00",
+   "kind": "story",
+   "id": "034-character",
+   "title": "تشتري وتبيع، بس وش؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/034/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-08T09:00:00+03:00",
+   "kind": "reel",
+   "id": "24",
+   "code": "E6",
+   "title": "مين ينفّذ أمرك؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/24/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/24/reel-cover.jpg",
+    "caption": "المنصة هي الشاشة اللي قدامك، والوسيط (Broker) هو اللي ينفّذ أمرك أو يوصله للسوق.\nالشكل الحلو ما يكفي. تأكد من الترخيص من موقع الجهة الرقابية نفسها.\nأرسله لواحد بيفتح حساب قريب.\n#صرح #الوسيط #أساسيات_التداول #وعي_مالي\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-08T11:47:00+03:00",
+   "kind": "story",
+   "id": "035-ready",
+   "title": "قلّل المخاطرة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/035/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-08T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "24",
+   "title": "ساعة نورة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/24/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/24/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/24/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/24/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/24/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/24/slide-6.jpg"
+    ],
+    "caption": "وش أول شي تتأكّد منه قبل تشتري من محل ما تعرفه؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #وعي_مالي #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-08T21:47:00+03:00",
+   "kind": "story",
+   "id": "035-character",
+   "title": "الطريق للحين طويل",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/035/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-09T09:00:00+03:00",
+   "kind": "reel",
+   "id": "38",
+   "code": "E7",
+   "title": "ليش العملات أزواج؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/38/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/38/reel-cover.jpg",
+    "caption": "ما فيه عملة تتحرك لحالها، دايم مقابل عملة ثانية.\nإذا طلع EUR/USD، ممكن اليورو قوي، أو الدولار ضعيف، أو الاثنين مع بعض.\n#صرح #أزواج_العملات #الفوركس #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-09T11:47:00+03:00",
+   "kind": "story",
+   "id": "036-ready",
+   "title": "لا تستعجل",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/036/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-09T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "38",
+   "title": "سباق فهد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/38/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/38/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/38/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/38/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/38/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/38/slide-6.jpg"
+    ],
+    "caption": "مين فيكم يوصل أول إذا مشيتوا، أنت ولا خويك؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #أزواج_العملات #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-09T21:47:00+03:00",
+   "kind": "story",
+   "id": "036-character",
+   "title": "الزجاج للحين مغبّش",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/036/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-10T09:00:00+03:00",
+   "kind": "reel",
+   "id": "28",
+   "code": "E8",
+   "title": "تنفّذ الحين ولا تنتظر؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/28/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/28/reel-cover.jpg",
+    "caption": "الأمر الفوري (Market Order) ينفّذ بالسعر المتاح، وما يضمن لك السعر اللي توقعته.\nوالمعلّق (Pending Order) ينتظر سعر تحدده، وممكن ما يتنفّذ أصلًا.\nتستخدم أي واحد أكثر؟\n#صرح #أوامر_التداول #أساسيات_التداول #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-10T11:47:00+03:00",
+   "kind": "story",
+   "id": "037-ready",
+   "title": "الوقف قبل الدخول",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/037/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-10T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "28",
+   "title": "صندوق المانجو",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/28/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/28/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/28/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/28/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/28/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/28/slide-6.jpg"
+    ],
+    "caption": "لو أنت مكان نورة، بتتصل على أخت ريم عشان فرق الخمسة، ولا بترجع؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #أنواع_الأوامر #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-10T21:47:00+03:00",
+   "kind": "story",
+   "id": "037-character",
+   "title": "وين المخرج؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/037/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-11T09:00:00+03:00",
+   "kind": "reel",
+   "id": "42",
+   "code": "E9",
+   "title": "ليش ما لقى مشتري؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/42/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/42/reel-cover.jpg",
+    "caption": "السيولة (Liquidity) يعني فيه مشترين وبايعين يكفون، فتنفّذ بسهولة وبسعر قريب.\nإذا قلّت السيولة، ممكن يتوسع السبريد وتزيد تكلفة دخولك.\n#صرح #السيولة #السبريد #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-11T11:47:00+03:00",
+   "kind": "story",
+   "id": "038-ready",
+   "title": "جرّب أولًا على حساب تجريبي",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/038/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-11T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "42",
+   "title": "دباب فهد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/42/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/42/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/42/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/42/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/42/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/42/slide-6.jpg"
+    ],
+    "caption": "وش أصعب شي حاولت تبيعه، وما لقيت له مشتري؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #السيولة #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-11T21:47:00+03:00",
+   "kind": "story",
+   "id": "038-character",
+   "title": "بالرصاص قبل الألوان",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/038/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-13T11:47:00+03:00",
+   "kind": "story",
+   "id": "039-ready",
+   "title": "العائد مقابل المخاطرة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/039/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-13T21:47:00+03:00",
+   "kind": "story",
+   "id": "039-character",
+   "title": "مشوار ساعة عشان قهوة؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/039/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-14T09:00:00+03:00",
+   "kind": "reel",
+   "id": "33",
+   "code": "E10",
+   "title": "انخصم منك وأنت نايم؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/33/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/33/reel-cover.jpg",
+    "caption": "الـ Swap رسوم تبييت، تنحسب إذا بقت صفقتك مفتوحة بعد موعد التبييت عند الوسيط.\nممكن ينخصم منك أو ينضاف لك، حسب الزوج واتجاه الصفقة ونوع حسابك. اسأل عنه قبل ما تبيّت.\nأرسله لواحد يترك صفقاته وينام.\n#صرح #رسوم_التبييت #الفوركس #أساسيات_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-14T11:47:00+03:00",
+   "kind": "story",
+   "id": "040-ready",
+   "title": "ابدأ من هنا",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/040/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-14T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "33",
+   "title": "خيمة سعد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/33/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/33/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/33/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/33/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/33/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/33/slide-6.jpg"
+    ],
+    "caption": "وش الشي اللي نسيته، وكل يوم كان يزيد عليك حسابه؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #رسوم_التبييت #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-14T21:47:00+03:00",
+   "kind": "story",
+   "id": "040-character",
+   "title": "وش معنى هالكلمة؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/040/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-15T09:00:00+03:00",
+   "kind": "reel",
+   "id": "41",
+   "code": "E11",
+   "title": "وش داخل المؤشر؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/41/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/41/reel-cover.jpg",
+    "caption": "مؤشر الأسهم (Index) سلة فيها أسهم شركات، وبعض المؤشرات تعطي الشركات الأكبر وزن أكبر.\nعشان كذا ممكن المؤشر يطلع، وشركات داخله نازلة.\n#صرح #المؤشرات #أساسيات_التداول #وعي_مالي\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-15T11:47:00+03:00",
+   "kind": "story",
+   "id": "041-ready",
+   "title": "بعد الخسارة، توقّف",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/041/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-15T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "41",
+   "title": "سلة ريم",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/41/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/41/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/41/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/41/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/41/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/41/slide-6.jpg"
+    ],
+    "caption": "لو شلنا الكوب اللي بـ٢٥، ترجع السلة لـ٣٠٠؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #مؤشرات_الأسهم #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-15T21:47:00+03:00",
+   "kind": "story",
+   "id": "041-character",
+   "title": "خسر الجيم وقام",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/041/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-16T09:00:00+03:00",
+   "kind": "reel",
+   "id": "13",
+   "code": "E12",
+   "title": "ثلاث صفقات… ولا وحدة؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/13/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/13/reel-cover.jpg",
+    "caption": "ثلاث صفقات ضد الدولار ممكن تتحرك كأنها صفقة وحدة.\nهذا الارتباط (Correlation)، وممكن يتغيّر مع الوقت.\nشيكه قبل ما تقول وزّعت المخاطرة.\n#صرح #الارتباط #إدارة_المخاطر #الفوركس\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-16T11:47:00+03:00",
+   "kind": "story",
+   "id": "042-ready",
+   "title": "وش هو زوج العملات؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/042/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-16T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "13",
+   "title": "شواحن سعد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/13/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/13/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/13/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/13/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/13/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/13/slide-6.jpg"
+    ],
+    "caption": "وش الشي اللي أخذت منه احتياط في السفر، وطلع كله ما ينفع؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #إدارة_المخاطر #أزواج_العملات #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-16T21:47:00+03:00",
+   "kind": "story",
+   "id": "042-character",
+   "title": "ليه دايم عملتين؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/042/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-17T09:00:00+03:00",
+   "kind": "reel",
+   "id": "09",
+   "code": "E1",
+   "title": "لا ترفع الحاجز بدري",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/09/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/09/reel-cover.jpg",
+    "caption": "ربح صفقتين ما يعني إن مستواك ثبت.\nقبل ما ترفع حجمك، قيّم نفسك على عدد أكبر من الصفقات، وخلّ مخاطرتك ثابتة.\nأرسله لواحد ربح صفقتين ورفع اللوت.\n#صرح #إدارة_المخاطر #اللوت #عقلية_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-17T11:47:00+03:00",
+   "kind": "story",
+   "id": "043-ready",
+   "title": "الدعم والمقاومة مناطق",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/043/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-17T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "09",
+   "title": "خمس نجوم",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/09/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/09/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/09/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/09/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/09/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/09/slide-6.jpg"
+    ],
+    "caption": "إذا احترت بين مقهيين، وش يهمّك أكثر في التعليقات: الطعم، ولا الخدمة، ولا الهدوء؟\n\nمثال افتراضي. محتوى توعوي، وليس توصية.\n#صرح #وعي_مالي #عقلية_التداول #اتخاذ_القرار"
+   }
+  },
+  {
+   "time": "2027-02-17T21:47:00+03:00",
+   "kind": "story",
+   "id": "043-character",
+   "title": "كل موجة وقفت بمكان",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/043/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-18T09:00:00+03:00",
+   "kind": "reel",
+   "id": "16",
+   "code": "E13",
+   "title": "تفتح القدر كل شوي؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/16/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/16/reel-cover.jpg",
+    "caption": "كل ما فتحت الصفقة وشيكت، زاد احتمال تتصرف بخوف وتطلع عن خطتك.\nحدد خروجك من البداية، وخلّ التنبيه يعلّمك.\nكم مرة تفتح الشارت باليوم؟\n#صرح #عقلية_التداول #الانضباط #خطة_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-18T11:47:00+03:00",
+   "kind": "story",
+   "id": "044-ready",
+   "title": "خسرت 50%؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/044/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-18T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "16",
+   "title": "طابور فهد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/16/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/16/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/16/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/16/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/16/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/16/slide-6.jpg"
+    ],
+    "caption": "ليش الطابور اللي تتركه يتحرّك أول ما تطلع منه؟\nأنت من اللي يثبتون مكانهم، ولا من اللي يبدّلون؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #عقلية_التداول #الانضباط #اتخاذ_القرار"
+   }
+  },
+  {
+   "time": "2027-02-18T21:47:00+03:00",
+   "kind": "story",
+   "id": "044-character",
+   "title": "راح نصّ الرصيد",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/044/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-20T11:47:00+03:00",
+   "kind": "story",
+   "id": "045-ready",
+   "title": "الاتجاه صديقك",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/045/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-20T21:47:00+03:00",
+   "kind": "story",
+   "id": "045-character",
+   "title": "أي درج يطلّعني؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/045/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-21T09:00:00+03:00",
+   "kind": "reel",
+   "id": "02",
+   "code": "E14",
+   "title": "ليش تبعّد وقفك؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/02/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/02/reel-cover.jpg",
+    "caption": "تأجّل المنبّه، تفوتك الرحلة. وتبعّد وقفك، تكبر خسارتك.\nحدّد وقف الخسارة قبل الدخول، ولا تبعّده عشان تهرب من الخسارة.\nأرسله لواحد يقول: خمس دقايق بس.\n#صرح #وقف_الخسارة #إدارة_المخاطر #عقلية_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-21T11:47:00+03:00",
+   "kind": "story",
+   "id": "046-ready",
+   "title": "وش هو الشارت؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/046/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-21T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "02",
+   "title": "تذكرة السينما",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/02/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/02/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/02/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/02/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/02/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/02/slide-6.jpg"
+    ],
+    "caption": "عمرك كمّلت شي ما تبيه، بس لأنك دفعت فيه؟\nهذي اسمها «مغالطة التكلفة الغارقة».\nاسأل نفسك: لو كان ببلاش، كنت بكمّل؟\nإذا عاجبك، كمّل.\n\nأرسلها للي ما يطلع من فيلم ممل.\nمحتوى توعوي، وليس توصية.\n\n#صرح #وعي_مالي #اتخاذ_القرار #التكلفة_الغارقة"
+   }
+  },
+  {
+   "time": "2027-02-21T21:47:00+03:00",
+   "kind": "story",
+   "id": "046-character",
+   "title": "كم طالت النبتة؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/046/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-22T09:00:00+03:00",
+   "kind": "reel",
+   "id": "14",
+   "code": "E15",
+   "title": "متى توقّف اليوم؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/14/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/14/reel-cover.jpg",
+    "caption": "حد الخسارة اليومي (Daily Loss Limit) هو المبلغ اللي إذا وصلته توقف تداول لين بكرة.\nحدده وأنت هادي قبل ما تبدأ، مو وأنت خسران.\nاحفظه، وحدد حدّك قبل يومك الجاي.\n#صرح #حد_الخسارة #إدارة_المخاطر #الانضباط\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-22T11:47:00+03:00",
+   "kind": "story",
+   "id": "047-ready",
+   "title": "الطمع يخرّب الخطة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/047/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-22T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "14",
+   "title": "آخر جولة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/14/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/14/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/14/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/14/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/14/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/14/slide-6.jpg"
+    ],
+    "caption": "كم مرّة قلت «آخر جولة» وطوّلت؟\nوش كان أصعب عليك، تترك اللعب أو تنهي يومك بخسارة؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #الانضباط #عقلية_التداول #إدارة_المخاطر"
+   }
+  },
+  {
+   "time": "2027-02-22T21:47:00+03:00",
+   "kind": "story",
+   "id": "047-character",
+   "title": "قطعة زيادة ومال البرج",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/047/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-23T09:00:00+03:00",
+   "kind": "reel",
+   "id": "04",
+   "code": "E16",
+   "title": "خسرت… يعني غلطت؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/04/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/04/reel-cover.jpg",
+    "caption": "ممكن تلتزم بخطتك وتخسر، وممكن تدخل عشوائي وتربح.\nنتيجة صفقة وحدة ما تحكم على قرارك. قيّم القرار نفسه.\n#صرح #عقلية_التداول #الانضباط #سجل_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-23T11:47:00+03:00",
+   "kind": "story",
+   "id": "048-ready",
+   "title": "قبل أول صفقة تأكّد من",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/048/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-23T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "04",
+   "title": "فهد ونورة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/04/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/04/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/04/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/04/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/04/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/04/slide-6.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/04/slide-7.jpg"
+    ],
+    "caption": "غطّ خانة الربح في سجلك، واسأل: هل التزمت بخطتي؟\nالربح ما يعني إن قرارك صح، والخسارة ما تعني إنه غلط.\n\nوش أصعب شي عليك في الالتزام بخطتك؟\nمثال افتراضي للتعلّم. محتوى توعوي، وليس توصية.\n\n#صرح #خطة_التداول #الانضباط #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-23T21:47:00+03:00",
+   "kind": "story",
+   "id": "048-character",
+   "title": "شيّك قبل تتحرّك",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/048/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-24T09:00:00+03:00",
+   "kind": "reel",
+   "id": "23",
+   "code": "E17",
+   "title": "خمس مؤشرات… وش أسوي؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/23/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/23/reel-cover.jpg",
+    "caption": "كثير من المؤشرات محسوبة من نفس السعر، فزيادتها ما تعني معلومات أكثر.\nمؤشر تفهمه وتعرف متى تستخدمه، أحسن من شاشة مليانة.\nكم مؤشر على شارتك الحين؟\n#صرح #المؤشرات_الفنية #التحليل_الفني #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-24T11:47:00+03:00",
+   "kind": "story",
+   "id": "049-ready",
+   "title": "خذ التجريبي بجدّية",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/049/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-24T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "23",
+   "title": "جدار ريم",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/23/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/23/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/23/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/23/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/23/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/23/slide-6.jpg"
+    ],
+    "caption": "وش القرار البسيط اللي سألت عنه ناس كثير، وطلعت محتار أكثر؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #المؤشرات_الفنية #التحليل_الفني #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-24T21:47:00+03:00",
+   "kind": "story",
+   "id": "049-character",
+   "title": "القاعة فاضية، وهي جادّة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/049/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-25T09:00:00+03:00",
+   "kind": "reel",
+   "id": "11",
+   "code": "E18",
+   "title": "تكسب 6 من 10… وتخسر؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/11/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/11/reel-cover.jpg",
+    "caption": "مثال افتراضي: 6 صفقات رابحة، كل وحدة 10. و4 خاسرة، كل وحدة 20. يعني ربحت 60 وخسرت 80، والصافي خسارة 20 قبل تكاليف التداول.\nنسبة الصفقات الرابحة (Win Rate) لحالها ما تكفي، شوف حجم الربح والخسارة معها.\nاحفظه وارجع له وقت ما تحتاجه.\n#صرح #نسبة_الربح #إدارة_المخاطر #عقلية_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-25T11:47:00+03:00",
+   "kind": "story",
+   "id": "050-ready",
+   "title": "قبل أول صفقة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/050/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-25T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "11",
+   "title": "كيك ريم",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/11/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/11/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/11/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/11/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/11/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/11/slide-6.jpg"
+    ],
+    "caption": "لو خرب طلب واحد من العشرة بدل طلبين، كم يبقى لريم؟ جرّب تحسبها.\n\nمثال افتراضي. محتوى توعوي، وليس توصية.\n#صرح #إدارة_المخاطر #وعي_مالي #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-25T21:47:00+03:00",
+   "kind": "story",
+   "id": "050-character",
+   "title": "وش بتسوّين فيها؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/050/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-27T11:47:00+03:00",
+   "kind": "story",
+   "id": "051-ready",
+   "title": "الجودة قبل العدد",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/051/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-27T21:47:00+03:00",
+   "kind": "story",
+   "id": "051-character",
+   "title": "ليه اختار هالعود؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/051/character.jpg"
+   }
+  },
+  {
+   "time": "2027-02-28T09:00:00+03:00",
+   "kind": "reel",
+   "id": "05",
+   "code": "E19",
+   "title": "جرّبتها قبل العزيمة؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/05/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/05/reel-cover.jpg",
+    "caption": "الاختبار التاريخي (Backtesting) يعني تجرّب خطتك على بيانات قديمة قبل فلوسك.\nيعطيك فكرة عن خطتك، بس ما يضمن لك اللي جاي.\n#صرح #الاختبار_التاريخي #خطة_التداول #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-02-28T11:47:00+03:00",
+   "kind": "story",
+   "id": "052-ready",
+   "title": "قاعدة اليوم",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/052/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-02-28T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "05",
+   "title": "داخل الشمعة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/05/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/05/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/05/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/05/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/05/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/05/slide-6.jpg"
+    ],
+    "caption": "تختبر استراتيجيتك على شارت قديم؟ لا تفترض إن الهدف وصل أول.\nالشمعة الكبيرة توريك وين وصل السعر، والفريم الأصغر يوريك أيّهم أول.\n\nاحفظها قبل اختبارك الجاي.\nمثال افتراضي للتعلّم. محتوى توعوي، وليس توصية.\n\n#صرح #الشموع_اليابانية #اختبار_الاستراتيجية #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-02-28T21:47:00+03:00",
+   "kind": "story",
+   "id": "052-character",
+   "title": "صوّرت طريق المخرج",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/052/character.jpg"
+   }
+  },
+  {
+   "time": "2027-03-01T09:00:00+03:00",
+   "kind": "reel",
+   "id": "39",
+   "code": "E20",
+   "title": "سباق قصير ولا ماراثون؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/39/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/39/reel-cover.jpg",
+    "caption": "الـ Scalping صفقات قصيرة، أحيانًا دقايق. والـ Swing صفقات ممكن تمتد أيام.\nما فيه أسلوب أفضل للكل. اختر اللي يناسب وقتك.\nأنت سباق قصير ولا ماراثون؟\n#صرح #أسلوب_التداول #سكالبينج #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-03-01T11:47:00+03:00",
+   "kind": "story",
+   "id": "053-ready",
+   "title": "ثبّت قواعدك",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/053/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-03-01T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "39",
+   "title": "نبتة ريم",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/39/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/39/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/39/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/39/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/39/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/39/slide-6.jpg"
+    ],
+    "caption": "وش النبتة اللي عاشت معك رغم انشغالك؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #أسلوب_التداول #خطة_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-03-01T21:47:00+03:00",
+   "kind": "story",
+   "id": "053-character",
+   "title": "كل يوم يغيّر مكانها!",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/053/character.jpg"
+   }
+  },
+  {
+   "time": "2027-03-02T09:00:00+03:00",
+   "kind": "reel",
+   "id": "18",
+   "code": "E21",
+   "title": "فلوس الإيجار؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/18/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/18/reel-cover.jpg",
+    "caption": "فلوس الإيجار والطوارئ مكانها برا حساب التداول.\nلا تتداول إلا بمبلغ لو خسرته كله، حياتك ما تتأثر.\nأرسله لواحد تهمّك مصلحته.\n#صرح #رأس_مال_المخاطرة #إدارة_المخاطر #وعي_مالي\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-03-02T11:47:00+03:00",
+   "kind": "story",
+   "id": "054-ready",
+   "title": "وش هي الشمعة؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/054/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-03-02T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "18",
+   "title": "عباية نورة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/18/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/18/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/18/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/18/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/18/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/18/slide-6.jpg"
+    ],
+    "caption": "عندك غرض تحبّه، بس من كثر ما تخاف عليه نادر تستخدمه؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #إدارة_المخاطر #وعي_مالي #عقلية_التداول"
+   }
+  },
+  {
+   "time": "2027-03-02T21:47:00+03:00",
+   "kind": "story",
+   "id": "054-character",
+   "title": "يوم كامل في شمعة؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/054/character.jpg"
+   }
+  },
+  {
+   "time": "2027-03-03T09:00:00+03:00",
+   "kind": "reel",
+   "id": "27",
+   "code": "E22",
+   "title": "ليش السوق فتح بعيد؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/27/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/27/reel-cover.jpg",
+    "caption": "الفوركس يقفل بالويكند والأخبار مستمرة، فممكن يفتح السوق على سعر بعيد. هذا الـ Gap.\nووقتها ممكن وقف الخسارة يتنفّذ على سعر أبعد من اللي حددته.\nاحفظه وارجع له وقت ما تحتاجه.\n#صرح #الفجوة_السعرية #وقف_الخسارة #الفوركس\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-03-03T11:47:00+03:00",
+   "kind": "story",
+   "id": "055-ready",
+   "title": "الربح المضمون وهم",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/055/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-03-03T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "27",
+   "title": "موعد سعد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/27/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/27/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/27/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/27/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/27/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/27/slide-6.jpg"
+    ],
+    "caption": "وش أكثر شي فاتك وجوالك مقفل؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #الفجوة_السعرية #إدارة_المخاطر #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-03-03T21:47:00+03:00",
+   "kind": "story",
+   "id": "055-character",
+   "title": "مضمون؟ لا شكرًا",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/055/character.jpg"
+   }
+  },
+  {
+   "time": "2027-03-04T09:00:00+03:00",
+   "kind": "reel",
+   "id": "12",
+   "code": "E23",
+   "title": "صورة ربح بالقروب؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/12/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/12/reel-cover.jpg",
+    "caption": "صورة الربح ما تقول لك كم خسارة قبلها.\nهذا انحياز الاختيار (Selection Bias): تشوف اللي انعرض، وما تشوف الباقي.\nأرسله لقروب يحتاجه.\n#صرح #انحياز_الاختيار #عقلية_التداول #وعي_مالي\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-03-04T11:47:00+03:00",
+   "kind": "story",
+   "id": "056-ready",
+   "title": "وش أول شي تتعلمه؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/056/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-03-04T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "12",
+   "title": "مسبح الاستراحة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/12/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/12/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/12/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/12/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/12/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/12/slide-6.jpg"
+    ],
+    "caption": "قد حجزت مكان وطلع غير اللي تخيّلته من الصور؟\nوش التفصيلة اللي فاتتك؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #وعي_مالي #عقلية_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-03-04T21:47:00+03:00",
+   "kind": "story",
+   "id": "056-character",
+   "title": "بتبدأ بأي واحد؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/056/character.jpg"
+   }
+  },
+  {
+   "time": "2027-03-06T11:47:00+03:00",
+   "kind": "story",
+   "id": "057-ready",
+   "title": "الشمعة تحكي قصة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/057/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-03-06T21:47:00+03:00",
+   "kind": "story",
+   "id": "057-character",
+   "title": "لمس الموية وسحب رجله",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/057/character.jpg"
+   }
+  },
+  {
+   "time": "2027-03-07T09:00:00+03:00",
+   "kind": "reel",
+   "id": "45",
+   "code": "E24",
+   "title": "ليش الذهب نزل؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/45/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/45/reel-cover.jpg",
+    "caption": "الذهب والدولار كثير ما يمشون عكس بعض، بس هذا مو قانون.\nأحيانًا يطلعون سوا، لأن فيه عوامل ثانية تأثر على الذهب. لا تبني صفقتك على علاقة وحدة.\n#صرح #الذهب #الدولار #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-03-07T11:47:00+03:00",
+   "kind": "story",
+   "id": "058-ready",
+   "title": "الخسارة ليست فشلًا",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/058/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-03-07T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "45",
+   "title": "آيس كريم نورة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/45/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/45/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/45/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/45/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/45/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/45/slide-6.jpg"
+    ],
+    "caption": "أنت من ناس الآيس كريم في البرد، ولا مستحيل؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #الذهب_والدولار #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-03-07T21:47:00+03:00",
+   "kind": "story",
+   "id": "058-character",
+   "title": "وحدة احترقت بس",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/058/character.jpg"
+   }
+  },
+  {
+   "time": "2027-03-08T09:00:00+03:00",
+   "kind": "reel",
+   "id": "26",
+   "code": "E25",
+   "title": "كم تخاطر بكل صفقة؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/26/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/26/reel-cover.jpg",
+    "caption": "المخاطرة بكل صفقة (Risk per Trade) هي الخسارة اللي خططت لها قبل الدخول. والخسارة الفعلية ممكن تتجاوزها مع الانزلاق السعري (Slippage) أو الفجوات (Gap).\nكل ما كبرت النسبة، قلّ عدد الخسارات المتتالية اللي يتحملها حسابك.\nاحفظه، وراجع نسبتك قبل صفقتك الجاية.\n#صرح #إدارة_المخاطر #حجم_الصفقة #أساسيات_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-03-08T11:47:00+03:00",
+   "kind": "story",
+   "id": "059-ready",
+   "title": "التداول مهارة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/059/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-03-08T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "26",
+   "title": "سفرة ريم",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/26/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/26/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/26/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/26/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/26/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/26/slide-6.jpg"
+    ],
+    "caption": "وش أول سفرة خلصت فيها مصاريفك قبل ما تخلص الأيام؟\nوعلى وش راحت؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #إدارة_المخاطر #خطة_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-03-08T21:47:00+03:00",
+   "kind": "story",
+   "id": "059-character",
+   "title": "السهام صارت متقاربة",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/059/character.jpg"
+   }
+  },
+  {
+   "time": "2027-03-09T09:00:00+03:00",
+   "kind": "reel",
+   "id": "51",
+   "code": "E26",
+   "title": "نقل عفشه كرسي كرسي؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/51/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/51/reel-cover.jpg",
+    "caption": "العمولة (Commission) رسوم ممكن ياخذها الوسيط على تنفيذ صفقتك.\nمثال افتراضي: نفس الحجم الإجمالي، والوسيط يطبّق حد أدنى 20 على كل أمر. أمر واحد = 20، وخمسة أوامر = 100.\nشيك كيف تنحسب عمولتك قبل ما تقسّم أمرك.\n#صرح #عمولة_التداول #أساسيات_التداول #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-03-09T11:47:00+03:00",
+   "kind": "story",
+   "id": "060-ready",
+   "title": "جهّز دفتر صفقات",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/060/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-03-09T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "51",
+   "title": "توصيل نورة",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/51/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/51/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/51/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/51/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/51/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/51/slide-6.jpg"
+    ],
+    "caption": "كم مرّة طلبت غرض واحد، وطلع التوصيل قريب من سعره؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #عمولة_التداول #أساسيات_التداول #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-03-09T21:47:00+03:00",
+   "kind": "story",
+   "id": "060-character",
+   "title": "وش كان سببها؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/060/character.jpg"
+   }
+  },
+  {
+   "time": "2027-03-10T09:00:00+03:00",
+   "kind": "reel",
+   "id": "52",
+   "code": "E27",
+   "title": "رفعوا الفايدة… والدولار نزل؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/52/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/52/reel-cover.jpg",
+    "caption": "السوق ممكن يتحرك قبل قرار الفايدة، بناءً على المتوقع.\nعشان كذا ممكن يرفعونها، والدولار ينزل. قارن القرار بالمتوقع، مو بالرقم لحاله.\nأرسله لواحد يستغرب من حركة السوق بعد الأخبار.\n#صرح #قرار_الفائدة #أخبار_اقتصادية #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-03-10T11:47:00+03:00",
+   "kind": "story",
+   "id": "061-ready",
+   "title": "وش يعني اتجاه؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/061/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-03-10T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "52",
+   "title": "مفاجأة ريم",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/52/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/52/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/52/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/52/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/52/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/52/slide-6.jpg"
+    ],
+    "caption": "قد حسّيت إنهم يجهّزون لك مفاجأة؟ وش اللي كشفهم؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #قرار_الفائدة #أخبار_اقتصادية #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-03-10T21:47:00+03:00",
+   "kind": "story",
+   "id": "061-character",
+   "title": "طالع، نازل، ولا مستوي؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/061/character.jpg"
+   }
+  },
+  {
+   "time": "2027-03-11T09:00:00+03:00",
+   "kind": "reel",
+   "id": "53",
+   "code": "E28",
+   "title": "كسر المقاومة… ورجع؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/53/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/53/reel-cover.jpg",
+    "caption": "السعر يتعدّى المقاومة، والشمعة تغلق تحتها؟ هذا مثال على الكسر الكاذب (False Breakout).\nانتظر الإغلاق قبل ما تحكم. وحتى الإغلاق فوقها ما يضمن استمرار الصعود.\nاحفظه وارجع له وقت ما تحتاجه.\n#صرح #الكسر_الكاذب #التحليل_الفني #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-03-11T11:47:00+03:00",
+   "kind": "story",
+   "id": "062-ready",
+   "title": "لا تطارد السعر",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/062/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-03-11T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "53",
+   "title": "هدف فهد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/53/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/53/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/53/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/53/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/53/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/53/slide-6.jpg"
+    ],
+    "caption": "كم مرّة احتفلت بهدف، وبعدها انلغى؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #الكسر_الكاذب #التحليل_الفني #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-03-11T21:47:00+03:00",
+   "kind": "story",
+   "id": "062-character",
+   "title": "طار البالون",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/062/character.jpg"
+   }
+  },
+  {
+   "time": "2027-03-13T11:47:00+03:00",
+   "kind": "story",
+   "id": "063-ready",
+   "title": "وش هو الدعم؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/063/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-03-13T21:47:00+03:00",
+   "kind": "story",
+   "id": "063-character",
+   "title": "رجع من هالمنطقة مرتين",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/063/character.jpg"
+   }
+  },
+  {
+   "time": "2027-03-14T09:00:00+03:00",
+   "kind": "reel",
+   "id": "54",
+   "code": "E29",
+   "title": "ربح مضمون؟ ليش يبيعه؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/54/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/54/reel-cover.jpg",
+    "caption": "«ربح مضمون، وحوّل الحين»؟ هذي علامات خطر.\nقبل أي تحويل، تأكد من الترخيص من موقع الجهة الرقابية نفسها، وإنه يشمل النشاط. والترخيص ما يضمن الربح.\nأرسله لواحد تخاف عليه من هالعروض.\n#صرح #احتيال_مالي #وعي_مالي #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-03-14T11:47:00+03:00",
+   "kind": "story",
+   "id": "064-ready",
+   "title": "فكّر قبل أن تتداول",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/064/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-03-14T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "54",
+   "title": "لابتوب فهد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/54/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/54/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/54/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/54/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/54/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/54/slide-6.jpg"
+    ],
+    "caption": "وش أول كلمة في الإعلان تخلّيك تشكّ في العرض؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #احتيال_مالي #وعي_مالي #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-03-14T21:47:00+03:00",
+   "kind": "story",
+   "id": "064-character",
+   "title": "أي طريق يا سعد؟",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/064/character.jpg"
+   }
+  },
+  {
+   "time": "2027-03-15T09:00:00+03:00",
+   "kind": "reel",
+   "id": "55",
+   "code": "E30",
+   "title": "شارت ولا أخبار؟",
+   "action": "create_video_post",
+   "params": {
+    "video_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/55/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/55/reel-cover.jpg",
+    "caption": "التحليل الفني يدرس حركة السعر، والأساسي يدرس العوامل اللي ممكن تحرّكه، مثل الفايدة والتضخم.\nافهم الاثنين، وما فيه واحد فيهم يضمن النتيجة.\nأنت تبدأ بالشارت ولا بالأخبار؟\n#صرح #التحليل_الفني #التحليل_الأساسي #تعلم_التداول\nمحتوى تعليمي، وليس توصية.",
+    "share_to_feed": true,
+    "is_ai_generated": true
+   }
+  },
+  {
+   "time": "2027-03-15T11:47:00+03:00",
+   "kind": "story",
+   "id": "065-ready",
+   "title": "من المعلومة للتطبيق",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/065/ready.jpg"
+   }
+  },
+  {
+   "time": "2027-03-15T21:00:00+03:00",
+   "kind": "carousel",
+   "id": "55",
+   "title": "حصان سعد",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/55/slide-1.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/55/slide-2.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/55/slide-3.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/55/slide-4.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/55/slide-5.jpg",
+     "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/posts/55/slide-6.jpg"
+    ],
+    "caption": "لو شفت الحصان يحسّن وقته كل تمرين، وش باقي تبي تعرف قبل السباق؟\n\nمحتوى توعوي، وليس توصية.\n#صرح #التحليل_الفني #التحليل_الأساسي #تعلم_التداول"
+   }
+  },
+  {
+   "time": "2027-03-15T21:47:00+03:00",
+   "kind": "story",
+   "id": "065-character",
+   "title": "شاف المقطع، وجا دوره",
+   "action": "create_story",
+   "params": {
+    "image_url": "https://raw.githubusercontent.com/omar7mfa/sarh-media/main/stories/065/character.jpg"
+   }
+  }
+ ]
+}
